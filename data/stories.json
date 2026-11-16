@@ -1,13 +1,93 @@
 {
-  "updated": "2026-11-13T05:58:17.200934+00:00",
+  "updated": "2026-11-16T05:48:00.969445+00:00",
   "count": 15,
   "stories": [
     {
-      "title": "American Beverage updates Every Bottle Back progress - Recycling Today",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMlNEYUx0S3ZVVXRyMmYwYjBudENacXAySU5mQ1phaS1VblYwb0plSGhsbUhnQ0hXWk9sWGZRdkQ1NWZzVzEwT3ZWOGJTbFNxOTZyems3c0VLT2Y1SnUwLXpOQlF5YkdhRXdwVmo0SVZVMVk2SjVTdl9OODNhWEgwYW5qRUJKMVVHckIyZGtKbnhWbWM?oc=5",
-      "source": "Recycling Today",
+      "title": "Woori Bank collects 85 tons of e-waste in employee recycling drive - 매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96MUlXYVN5NWxwRXhXMUdTV2Rjb2Y4S2ozejhiaHQxak5hNTJ3amlHWE41SXQwYnFFeW9qOEVxMjJtdjNucVJXWGtuQUMzVER6eVE?oc=5",
+      "source": "매일경제",
       "category": "Sustainability",
-      "published": "2026-11-12T22:00:00+00:00",
+      "published": "2026-11-16T05:25:49+00:00",
+      "image": null
+    },
+    {
+      "title": "INTERVIEW|We see huge demand for battery storage in India, says Grid Green Global CEO - The New Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeDNpUHc0T05mU2JMNTlYSk9SSXowUDdOSjJ1Q09oNUJoaWsxLVd5MjU4NVRCYXcxRjBmaUs2SjlkVXJsNFRxY2EyZmNGN3NFWEdLTXprcGdhNTJkclg1Ym5FUGxVNVdNeU1rT3NvamNZdjdyWkpjX1UzTEN5MmtxZVphY2JKLWN2V2xxRHBlaTk5anB6VU1fMVNwTHpZTWN0RmJBc3EyVHdVX29Dd3dDY1RTWUJvVVRSNUFMVVdacElaU05seWxNbElkNm1KdjJKQVpv0gHgAUFVX3lxTE15YWNud0Y1UEo1cE9NdERNVmZQS2daODdSN2I4YkVWY1BIcDFTS3JhX0ltOW5POW9BVFlUYVpiN3dQc1F0X2QxZTdnRHFmNXJIdmpCbV94ZkEtVm5DMGlDTnllcXc2NGxlcFFVWkxzUjMwWi1FUXBkbzluMlh3QkxkY3NEdDVLRFhrdUtxakMwUVpjMkZKakM5aGxQVzBSa254UFFDXzgyazh1ZjE2OHBCdGZqWXFLNENXenJ0TktRZHhGVGsyQjY0R01iMW44Z3FkSml0UFRLMlZGNGZmV21K?oc=5",
+      "source": "The New Indian Express",
+      "category": "Energy Transition",
+      "published": "2026-11-16T03:39:58+00:00",
+      "image": null
+    },
+    {
+      "title": "Real Madrid follow Barcelona's lead with ambitious new sustainability initiative at the Bernabeu - Football Ground Guide",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZzdIc0JNbGdHek1VT0VLdnNsb3h3ekZNX0JlSW9nSVFXNW9qOTFSVE5tNDJndEF1WHNteDZ4YWlJcDlRZ08wN1NpZFRBbzZfblVHV3R2eW1wbHdNSWdnSzZ3ZGIzeWp5bEtGUGhoeGs2Q21FSHFiVnhodTMzQnFXUEdhWWpjVEExaGVIMXhLZV9vOTM0dS05Vm44OTJYRjJ1dXpUcGd3UDJLNWhYNDBTUDJZYVYxX3dIaTY4M1lnOVg5LVI5OTZIcDg2T3ZRSWpvcWxF?oc=5",
+      "source": "Football Ground Guide",
+      "category": "Sustainability",
+      "published": "2026-11-15T21:56:36+00:00",
+      "image": null
+    },
+    {
+      "title": "Editorial: Give more SC counties the option to use their sales tax for conservation work - Post and Courier",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa2c0V3I4dEg1Y1F6ekhTZzUxS1FENkc0dVdldVIxTi1xd3ZRaFZFS2NIUjMwTFBCNFFBWHBwbHRwOHFCSG1WWkxfRDIzcUhCSTVTcF81dThMb1NoYVRuaXRjc1ZUVkpjSkZIal9BdnNUbUhQSEFUZ0FiQjV3bHBjYUZXaDdaeWNCSWdXcS1LSURtbTZQTjF2TzRlNnhTZ2l2Q2hHR3FWaHNoRmlJeFdFSHJleDZNazN6ZjB4YlFUUGl0VnFNZTBBTjVYblM?oc=5",
+      "source": "Post and Courier",
+      "category": "Sustainability",
+      "published": "2026-11-14T20:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "An Obscure Utility Calculation Is Putting a Thumb on the Scale for Gas in Georgia - Inside Climate News",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbkVQeFl4UFYzQWRyUi1QWUhCc2FaeHd4NkxQdzV0Q3psQ3hOUG04bk9UZW54Qnk1bUNIdlljVkxpMWdKeHVuemVBc1hmVmdCYXROWDJIdFA1TG9vLU9WeEpWTVd4WUtPSV9xb0ZzTGxaazRTdnhSclZHWFBJNi0xc3Vibw?oc=5",
+      "source": "Inside Climate News",
+      "category": "Energy Transition",
+      "published": "2026-11-14T09:55:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Masdar completes 173.7 MW battery project in California - ESS News",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa1VhbkU4eGFmeDdWSm92UlcwN3FuSE1TQmJ2azItLU5tRkE1dnlXRURiOWNaUlhlVU5FekZqWU9ubVJ5bXhOT3IxWHZNWlRQOHlfLVFsVmFkRmpVSnc0MGl4cVRNT3k3NWVQY1Z3SjNucXlueVVHbUhYUE15Ymx2d1NZRE5LR2tLamw0M0FLbGZ2LU5Xa1g4?oc=5",
+      "source": "ESS News",
+      "category": "Energy Transition",
+      "published": "2026-11-13T16:34:02+00:00",
+      "image": null
+    },
+    {
+      "title": "Essential Guide to Florida’s John Pennekamp Coral Reef State Park - Travel + Leisure",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObnBIRUFEaGJ0bmxyTFRic3hhcFNOQWR5ODVNVU1RTGRWd1ZUNjM3anhuNmI5cUpjNjQ3c3RmRkI0NE85RTM2Z1RMZ1RYcXV0Z0FDa2xoRm1GS1pFb0kybnVhbFRkb0RsS0poSEVDMS13enFNZHNWaXBRcnNsNm5NM25wb3Y?oc=5",
+      "source": "Travel + Leisure",
+      "category": "Environment",
+      "published": "2026-11-13T15:04:15+00:00",
+      "image": null
+    },
+    {
+      "title": "Packaging progress: 5 food and beverage companies making sustainability swaps - FoodNavigator.com",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQU09TMUZqZUJkVlNPeGl0Q04wZDlEdVBQcWhCYXlaVVVJZVRvMjgwb0RnVzg4NGpwVnc4bTM2TjVrX00zazJCTHFBb3pFdTFvcGUxcDJPd1lwZndNTVdGT2hLdTBKMkx3TXIyZE9qR21pa29WRE9va3JlOTlKOE40a1FKSEtUZnptMGN3NzVOUzlfMFNIS1BTUFVoNWxKel8xWGc?oc=5",
+      "source": "FoodNavigator.com",
+      "category": "Sustainability",
+      "published": "2026-11-13T14:10:40+00:00",
+      "image": null
+    },
+    {
+      "title": "Mercedes-Benz plans to scale up green hydrogen-based steel use in luxury cars following successful Namibian pilot - Hydrogen Insight",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNc004dnM2Y3ZubUxkbzU2aUJ0a3lmYnVwNG5oOW4yWG9NU1dpNDJ0eEpndjFLNGNUZnRyMExaNW1JVHNlWjhVSGVjMHRwY2dVZDFLczhXQ2VyRV85YU9HeTdRbElNTHNobC02cmxSRVRvTmNNcTBiTVN4dl94SnczWXZEWXRtZGoxWDUxV2tlbXBQLUZ0YmxCcUhaSVlaSDh5Zl9JU01jeWVkVTFxbTdjQXN0NTZjSGx0ZVZQd3hyN1hydEJpdTlEU3YwdHhoMEZQRFBYWXQ1ZE43T0JqckpqMFRxX3Q3Q0VySUdndGd4dXUxc2xMc2t0NTI3Q2Q?oc=5",
+      "source": "Hydrogen Insight",
+      "category": "Climate Tech",
+      "published": "2026-11-13T13:43:33+00:00",
+      "image": null
+    },
+    {
+      "title": "Oman unveils winners in 3rd green hydrogen auction, opens new one - Renewables Now",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa21ZSUNsVUNPOE1hMndfcHlUTEV1YldjeXlHNTMyMG9odURNd01ISzBMNFI4aG00Y0FvWERWNVlsdGpfTkRSUXZRbGVyNzd3ZFZIdk1ES294NlhUZHd3dENla1Y1RFpmNlVvVHRaaXNOT2RBWnh1X0xOSnpMbVRLczFlNmxjUkl6cW1DM2dSWERkRE4tSGNVaG5YTXRrTmpQaUVGUms4UQ?oc=5",
+      "source": "Renewables Now",
+      "category": "Climate Tech",
+      "published": "2026-11-13T07:54:48+00:00",
+      "image": null
+    },
+    {
+      "title": "Cement industry calls for government support to speed up emissions cuts - New Civil Engineer",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5OOHVqbGNoUi1sWlFJYkpkcHg0QzlGVjdTVGZ4YWxCWDFjcVBrb3VqR3lYRDNqVDhscklMZ1Bmbkhrd1FURXNMaW8yQUdvRU40NGZsRg?oc=5",
+      "source": "New Civil Engineer",
+      "category": "Emissions Reduction",
+      "published": "2026-11-13T06:37:11+00:00",
       "image": null
     },
     {
@@ -19,59 +99,11 @@
       "image": null
     },
     {
-      "title": "SolaREIT Surpasses $8.5 Billion Project Value Milestone in Clean Energy Land Financing - citybiz",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbjNNZEE2X1hDWDRzdzJyYXJQOGlvYmw4QzdyeE1jYnhwMTdhSkRhNDVPR0Y1Y0FfcnJweGJTdENUOUdFX1FQUGpLYml3V1h2OFJQczZtUHlLN1FCQVA3SzBuRGxZRzRoSkhnWUQwR3EwOWU1VXBLVC1rS1N4bTBIRjBzZFZCNTI2bzF1bnFVM2NsdG84aWQzN3lmVWxRVnNaLURZS1dIUzdUYVZqZUl1MUZNUXN5NkJYQVNLTThfbjBNZw?oc=5",
-      "source": "citybiz",
-      "category": "Energy Transition",
-      "published": "2026-11-12T20:41:54+00:00",
-      "image": null
-    },
-    {
-      "title": "As coal burn declines, rising power demand will be primarily met by renewables: EIA - Utility Dive",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcmlNN0NTYXlud2RQWjVqVDhnYVY4N25aT3ZndEpzTUxsLXotY2xBQmd6Z3AtZnFrWm5wcDJOWG81dTY2dkJsRU9VbFRaOUhPMlY5LXI2bUs0NDVOalVoUGVXMW5tMlpUcHpscl9oMnhNLXhtRHBBZXpzelJiNjJ5YXB6Y0JLRWdoUzRFT25waHhjLTB0Q0NnUlg1OC1oX1BzRGtxbHgwb3Vzc08zb2YybXNBMmg5QQ?oc=5",
-      "source": "Utility Dive",
-      "category": "Energy Transition",
-      "published": "2026-11-12T18:28:45+00:00",
-      "image": null
-    },
-    {
-      "title": "COP31: CDP’s Pietro Bertazzi on Policy, Action & Progress - Sustainability Magazine",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQmduck1aTzR1bkZBSVhmSnZkNlVMU3J5ek5ReVhCb1RrbFpDcHpHS1JfQ3ZwY2dOX200YmlUenRMaERWZXpkVkpuMDBNaW50bHZXMzJRalBvc2J6QXIzZi1rQl9vRU9CbC03TDBSTHJWZmR2SGpUT25mTWlIRFI2SWpvaU5jNGZwS0lidmR2aVE?oc=5",
-      "source": "Sustainability Magazine",
-      "category": "Sustainability",
-      "published": "2026-11-12T12:55:54+00:00",
-      "image": null
-    },
-    {
-      "title": "FG’s quest for $337bn 2035 emissions-reduction target - Blueprint Newspapers",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1BMVZ5QmJNOGh6LUQ2NlVLWkpJdGROblBJa0hQN19nbXF0U3RxZkZ2M0FIM2ZIclVMVDBrTjJSTEVLcTZGM1F0VmllUGpucU9zdHFwSHdCT1NLdlhETmpsN0xtR3dZdG1uSDFRNkZfUVdyLV95V0VxRWRRRlpDQQ?oc=5",
-      "source": "Blueprint Newspapers",
+      "title": "COP31: 7,500 cities outpace national governments in climate targets, says global alliance - Down To Earth",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYmt3dzNuaXVrbXNTbFNrTnBLc3VuVERRZkhIcXprdzlheWYxaGZqcEtqYldRdjdMcTdUZlF1bjN2MlRxVy1RemZ5Z0FPaEt4MXhReHhxVXdtMUtmOUFIX2Y3Q0drV3g0aGh2UWtlQTlJVkdPeE1tZktBMnF5RXcwbTlnbjhuSndyMEtHT1FjNDVjY0lRdEkzZUxfSmJHSXBDQWVxbkdKOUVGcl8xLUt5M0J4eHU0S2FsMWF6RWc2YURaaVZDaEhSNzZtejfSAdoBQVVfeXFMTTJpcHd1V0J2OEdwNlN5czNCVWoxRDJHQW5kcGJVekVKZGNGMGlFcVBjU3E2YXRFYVJYQzZ0NzVHNTZTeHVKY0xoT2hmbUtQWGozcVBKQmtlamozdGtRTjl2Nk5mQzRveHpYTEMxUUV0Y05vcS1zSkMzN280OWdMaUNYNXVKT2pzeXpzVkt0YjQwRmktd0V1T2w2RnNIdjU1RlVKNV9seUs5MktrbTRhQW82N05zM0RVbzJ0dXVLbEp0Mkl3eExxejhWZW05dG9pc2xRWS1oZVVjQkE?oc=5",
+      "source": "Down To Earth",
       "category": "Emissions Reduction",
-      "published": "2026-11-12T12:51:17+00:00",
-      "image": null
-    },
-    {
-      "title": "Meta backs low-carbon cement to curb data centre construction emissions - Traders Union",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOemM3a0RQQkNRYWlrVllWODVULTJSbDFJbFU3X1AxQ1B6OWh5VklxX1pPZnUwNUJ1NzNRdGtudXVkNmM1ZEVfS3I3WldxZGNURmZKejNiU1dVYVVfUUl6SXdPdzdkaS1hTXpfeGVuU282MlRyTFQ3TU41TWJzUTZyWjhfblVySTJ4UzRxWHBRUkkwV3c?oc=5",
-      "source": "Traders Union",
-      "category": "Emissions Reduction",
-      "published": "2026-11-12T12:35:34+00:00",
-      "image": null
-    },
-    {
-      "title": "Big Law Cashes In on AI-Driven Solar, Battery Deal Surge in Texas - Bloomberg Law News",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVXdOaFgxQXl5TVB1cTBmZTRBakFjaWlJVUFyNkQ3QWhwbGZ2ZVRmMVV4cjBuaFhaNjM5YXM4NEc2b050RHdTbjF5ZHFERzZHb21xMzlKYWFFVjBza3BfVmpuTEdPczJhb2w1NFJkQlc1RFg1WEJDVnZSTnhMeDVYd2JFVE9jWFhlbnExWk5LaWFXQ0FuU29RdjVOX21TOEVXQk00QW9FOG1Bc2htY290WTVFbmhBYjA?oc=5",
-      "source": "Bloomberg Law News",
-      "category": "Energy Transition",
-      "published": "2026-11-12T10:30:00+00:00",
-      "image": null
-    },
-    {
-      "title": "FAU wins nearly $1.25M to study which corals survive best - keysnews.com",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQc2ZWZlRzeGRsYUQtOTJUY1VxNlVvaEZGTFl4STJUcWpxZVZfSW5kZE56RnliNlNlY2YwZGJ6VjlSYmJZczVDMzFzY2FIVEI1eHJ0VnJsWTZnSFJGa1BFbE9HdFMtVGlLeV96TENHOTAzUlI1bTJIN1p4VVJ3NWFid0Z1UUxWeUswNmNLRERxYmhzaGZwMThIOTdndmRyNU9lQmQ0aWp4d1RWRTliQU56NTItUmc1ZXZJTTl1QzhMc1pFZnR2Z3BhMVBoa0NVSTZaQ0xsei16bEc1SUtheEs1N1lQWFdRN19lakJVSm43NA?oc=5",
-      "source": "keysnews.com",
-      "category": "Environment",
-      "published": "2026-11-12T05:00:00+00:00",
+      "published": "2026-11-11T14:32:15+00:00",
       "image": null
     },
     {
@@ -83,43 +115,11 @@
       "image": null
     },
     {
-      "title": "UAE-based Sahamco unveils $25 billion green hydrogen and ammonia project in Morocco - BioEnergy Times",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNci1mMnJFbHJSNkpsNFdWUFdQRm1Fb3g3Qi1oRUM1d3lGU2czQ3J6Y0p5SmRPdFk0Vzhjem9Pc2dDX25TdG9GRHJHalJxUVczMndFd0dpQ1RXMEE2eThFbFRnb2k2MUNhMkJMMUE3RG90MjlQTElWZlZYNFNxM1dVWjFrcFZYSXdTMEpsT1REVFZjZmpNQThOYUtXWmZFanB2aFI0cnVLdDg1YzZ3bVpZ?oc=5",
-      "source": "BioEnergy Times",
-      "category": "Climate Tech",
-      "published": "2026-11-11T08:16:10+00:00",
-      "image": null
-    },
-    {
-      "title": "Polluter pays or taxpayer pays? Weaker EU carbon prices widen the carbon capture funding gap - Institute for Energy Economics and Financial Analysis (IEEFA)",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYk5DQktseEJpMEZzWklCNXlGQ1FRRWF6SzFIbU43cXN5dUtrbEpLbE1YdV9YZWlXWjNrN1JwUlVOQ3N6WEFYQjhmTUxuSzlRUmpEbHk1Nkpzd2E0a1Ftck9aeFhGa0NpQ1NkS1ZHOFlJaG5fOGdSb08yWUhrTllrRGpQb3had09iTDY1X2JyU2hUWklWNWYwOVFJOVJGbVoxYXk3QnhRWWtZbzE0S1V2LUFxUXJaZw?oc=5",
-      "source": "Institute for Energy Economics and Financial Analysis (IEEFA)",
-      "category": "Climate Tech",
-      "published": "2026-11-11T04:50:57+00:00",
-      "image": null
-    },
-    {
       "title": "Green Hydrogen: Sahamco Holding Unveils $25 Bln Project in Dakhla - The North Africa Post",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOU1BPZ2NkRzJwWTYwaHBXcjJ1X19XY3hSeW13Y3FQb1JQWWtHTlVRS0xpdnZ1SlBERkVqaU8weUZiX0NPc1AycF9oTVJpZTVkWF9NNjg2UWt4Y3RrcElQQm1EMUtCcHNsRUFoV005Z0hvbEJHaU9QU01JejR0MWFnbzY1aGZVOS0xY1I4WW1jVktIUE94SThZT3VfV1R3a3dtV2duUndR?oc=5",
       "source": "The North Africa Post",
       "category": "Climate Tech",
       "published": "2026-11-10T17:00:20+00:00",
-      "image": null
-    },
-    {
-      "title": "UC Berkeley professor honored for breakthrough research in plastic recycling - Daily Cal",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQeDQwaExCQV82MjlIOWhmM2VuZm8tRDhnUThWVVRRUDhCR2FzX0ptMDFwaUI5WHNZVkU3T05mU1lMVkd1NzNkNVNyQ0Y0REs3MHBjdzMtQThGQmc3WnR6MUEzcGdLSmZ0X1cxZklhbWxwbUt6R3Vhb3NXUnNJMXhYNjM0OV9GcnBzYTloLVkyMEx0UzM0em1rTnZFd2NGemo5WHctZ29pTTZfWHZNOWdyXzVHamRyQlRUOEtwWDNrS1I3MEpYUjhRRkxmVFVjV3FNdk5Qd09DUkgtNEpMZDRXM3h6amdxYlRMdFYwMFlpZTQ3NGRJaGNfbURqTEd3Zk9hRmVYYTZWeDBrZVhJeUow?oc=5",
-      "source": "Daily Cal",
-      "category": "Sustainability",
-      "published": "2026-11-10T13:30:00+00:00",
-      "image": null
-    },
-    {
-      "title": "Sustainability Risk Tools Dashboard - United Nations Environment Programme Finance Initiative (UNEP FI)",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5sUERzVkZUVmZEWjdmaWVrLVM2NUhNRk9qeC1BZndOb1o1WWE4RC1tRzIycDR4S3lMR2dyMldTU09DQlZFWTEyUGVnRDA2TWhSY1h3MVdZaC12YUd2bFNSSHZ0THp2bVZyNDFGUkRtakstWmVsRkN1QVVKb2E?oc=5",
-      "source": "United Nations Environment Programme Finance Initiative (UNEP FI)",
-      "category": "Sustainability",
-      "published": "2026-11-10T10:36:51+00:00",
       "image": null
     }
   ]
