@@ -1,7 +1,87 @@
 {
-  "updated": "2026-12-22T06:10:13.956388+00:00",
-  "count": 8,
+  "updated": "2026-12-25T05:24:49.157348+00:00",
+  "count": 15,
   "stories": [
+    {
+      "title": "Spain Launches 130MW Jaulón Green Hydrogen Project - Fuel Cells Works",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaFhfZVhYT0tGaUtrYlVUTjA4NFBtRm43bGp1U1NKQ0l4WkJQSE9SZmx0Vm5rSXQtTE9yN0x1WTJjWm55ZnNjU3h1MGRNWkNjSnE0c3I4UUFZeDJOdGl3aXBzeG5VNllWbTl0bUN5RXhUVHdKbGVKMUpqZ0hrSTdZTFZvaGFWRmUwVEVRN2tUeVd3cWlTQVNvWTlwTEloN3dYblE1ZnZxQllqMlFIWUFmcERCMDVKTHhNTm5Rcg?oc=5",
+      "source": "Fuel Cells Works",
+      "category": "Climate Tech",
+      "published": "2026-12-24T14:41:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Renewable Energy & Storage Stocks to Buy Ahead of a Record '27 AI-Driven Surge - Zacks Investment Research",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTi1qVFlNaXBaM3ZHdU1LWUJmRWJLbFVxZ1VIcGZlVDhNY3NyTi1jUVhLSTJGUDJGUERxc3BWcUtldjhLb3pCejBXNFc4cktpcTRkZlYyencxSFNXaV9sTUhmQXhnNlNDR0JVWUtwYVZXSXVLbjI1QUt6OVZ3enRmMk1VdTl2OGgwMnprUXNhVFhTV3ZoQWpxMEo3X0dwOWhfeDhESGFVMUJxN2dkNm5YRDBRN3Z2dVE?oc=5",
+      "source": "Zacks Investment Research",
+      "category": "Energy Transition",
+      "published": "2026-12-23T17:34:49+00:00",
+      "image": null
+    },
+    {
+      "title": "New Solar Panels Make Green Hydrogen Without Electrolysis - CleanTechnica",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQU3hocTlQREFDbGFYNW8wTE8wZHRCMDJtRU1uTmcwRnY4ZldqaXo4WEFpMHhnMnBfSUNNcGx2NTVZNzdLZG5jRHBpbWhyOWltTHBBQXI0dnlPX3ZtSkNNTElfX09vQnhhcDF6U1lYczg3cElTNGZTV0x0Q0ZSSTJLQjluWHZsd3JQaTRaYS1OeGpjMFRxMGl3NExac2Y5WVVPc2VN?oc=5",
+      "source": "CleanTechnica",
+      "category": "Climate Tech",
+      "published": "2026-12-23T17:32:44+00:00",
+      "image": null
+    },
+    {
+      "title": "Florida shrimpers want to drag nets in protected waters home to a rare coral reef - Miami Herald",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1MUGtYLS1LVlNsSjZTc2d5eHZrbV90d1h6bUEzY1NhZUpVRENjTFQxOE5PYXlFemo4bndGNW1RVlo3Ui1aaTJhRVZWUzY4ajR5X0dXdUFpUG01bXRJOGxjUkNGaF9PQWY0TTlNUDJwclFxNlFsNFRWNmhtMm3SAXxBVV95cUxPb1VBMmdWLVgwTWpRODBlTUNCbkc0Z3RKdm5YTHluTFBkdVdwMURrWTV6YnJ0cjJqY3N1dG9yOWV5SXNqX2ktV3FiTEtGUlliTGRQa2lSaUNEVzRHMlRXQ0diRDRBVWx6cE42TzFlRkRwMXNzbmRzd1ZkSTdS?oc=5",
+      "source": "Miami Herald",
+      "category": "Environment",
+      "published": "2026-12-23T10:15:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Namibia for Life - World Wildlife Fund",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUFJXVkp3TkhQenh1VUFBZHFaSFluVUpYVHN6N2pjRll6WEtnRHZHRFdnY3pHVFE0V1VTRUVTV2lOc1IxOU1Nd0d5TXpEbS1GSHdvLXhFbzFNWV9fWEkzbnhUdjQ2VHY5MHZneS02cGtkRnp4QlEyenRUUWxiRkFON3J0Mm0weVEwa2JkQmR0UjRQd3d2dWNXMzJ3?oc=5",
+      "source": "World Wildlife Fund",
+      "category": "Sustainability",
+      "published": "2026-12-23T02:08:39+00:00",
+      "image": null
+    },
+    {
+      "title": "Santa Barbara Plans Multi-Year Effort to Replenish Financial Reserves - Santa Barbara Independent",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcTJER0hxMnpUZklHLTZqd0U1SnpqU1luNDl5elczV2hzUDRoRWFBdDZSeUtHR3FxYXdyUkNYME43RjQ4Slo1VlB6bThUQmRDMWJiNTc4QjBtbHBfT3otRWptOElveElCbEMzNUJHSC1uQXRCWTkzU1pwTmI3aGtRa2JPVWtZUU1vRlRtVTdCWW9HRU5kS1RqNEpaUEQ3QlZQNU1JVVBR?oc=5",
+      "source": "Santa Barbara Independent",
+      "category": "Sustainability",
+      "published": "2026-12-22T20:58:30+00:00",
+      "image": null
+    },
+    {
+      "title": "EVs Don't Need A Battery Breakthrough To Get Cheaper Than Gas Cars - InsideEVs",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSkJrUGN2YmRTZ2FjeHJ3ZGhWcGNOQjZTclNqZHgxX05DYWpsSUNtLU82U3dNVFJoUVVacjltaWx4TDBfaFZLeU1fYzhqcUlnTXk0b2VwWlRKcWhkR2doY2VIbTRpSGtaWHNGY0hMdlo1amlwbGllek5CQUVVRzY2TA?oc=5",
+      "source": "InsideEVs",
+      "category": "Climate Tech",
+      "published": "2026-12-22T20:39:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Germany Passes Three Million Battery Storage Systems – Large-Scale Storage Heading for Record - Renewable Energy Industry",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdnJwNmJ4Rm12MlppZGNtbGp2emhCa2I0OWMtTzZwdHRoUnB4eDV5QlQ1T3ZwRkQtalV0UEpfWTNPdENRUC1XaEF5N01lVUtPdU1MOWtITDZlNDRnczRNT1k0SDNZdEh0ZnlyM29WczEwQ2cxX3lRUkhiZG5JcGtZSHBJeC1qZklORHBRam05RldJTmpmZjY3UDRBOG5ZNHVhVlJCMWQ4eHJXWEJvOEZncDFWRklHVlM3OEhGVVhyXzh3d3lqUGw3Sm5GdUZBVk4xYk9KeEstSWVTV244RzZVM0VvNW1GYmN2SDRMUVhn?oc=5",
+      "source": "Renewable Energy Industry",
+      "category": "Energy Transition",
+      "published": "2026-12-22T15:50:56+00:00",
+      "image": null
+    },
+    {
+      "title": "EU unveils long-awaited plans to ease green hydrogen rules - gasworld",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbnBwbTU5R2RlTHFZRGM2bUc5U1JRbmVYWlZsLWZva0hnUGJJelEyNno5UG4ySzdETDFBbmFyXzFUV3N3b1N0RjY1MjRqemc5cGpCLS0wR2h5UUpGcDdPSlBZZ09sSVpnQjZWOWFRQWwxQ0QxWHpHd0dNSkJrdkpidzBPakFES1JmRWZ0SXNZel8tMnBZRnl1TzZVcU1IbXl2SzI2Q1k0bFdIQQ?oc=5",
+      "source": "gasworld",
+      "category": "Climate Tech",
+      "published": "2026-12-22T12:02:48+00:00",
+      "image": null
+    },
+    {
+      "title": "Land Trust of North Alabama joins $496K regional conservation initiative - rocketcitynow.com",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNcmJWRzlsU0Jhak1NSF9fcjJHTkw0ZldFcHhXUmh2Q0drNGJKeTJyTW9QdHJRaUVuSGdOaDBRSXdQaC1Va0Z6Y1Q2Mm40cXVGSHpfMFJ5YW1kRm0ycnAwQ2RmRDVSdVVEZWZTWEhEZ0RUSjNYTVBsaWt2b3NCb1FkeF94V2c3MDQ2a3dwcE1VZXVUMjhMTmlrV05wNl96UzdIU0Z0Ny03X2E4TV9vc09tSnd3emN0RExMbXcxb0lreC12MWFCcE5VTUZ2N2xoWUpEMWpSR0FMQmJ4SmVVTVZQeGg0UG00aENSZTV2MUJHN3dVRFNLY3BfN0RTSExzLWs?oc=5",
+      "source": "rocketcitynow.com",
+      "category": "Sustainability",
+      "published": "2026-12-22T02:12:47+00:00",
+      "image": null
+    },
     {
       "title": "12 Stories That Defined America’s Solar & Storage Surge in 2026 - CleanTechnica",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcnFZdmJCYUFSRllkdHhDZTRvTXppZUlxZ2dvSnR2TmVqYkFweUIyaWY5Q2VOTzZYVVBlUUttMGI2VzJWVWs2Mm9kMDA0VGZxUTkwNVZLSjZidXFmc1Z5Wk95SGwxNWlWOWxYSC1laHA2V1NoMmVkZ01zdlNvdjE3bF92dGpTX3AxSUhaWkVSVW1PSnViYkw1TFFuOTBiUzA?oc=5",
@@ -11,27 +91,19 @@
       "image": null
     },
     {
-      "title": "Large-scale storage on track to set a new record: Germany has more than 3 million battery storage units connected to the grid - ASSETPHYSICS",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQREcwdk9ybVlsVUEzM0lzcGtaTDdTRWMtRUJ3dEMyd2wwajdRVkV3LWcxNGwwZGxxcV9oZGRCVngwa0UwcWs1RWgzd0ZCRXBWSElXU2JTbU10OUNrUGczQVp5b0JXNWVaU1NiS2NjZXF2OVBIMzdMaHNKRlBnc0pfOFlnd3BZSVZtZ3BLX2NSMG1TUFNjaUZKdWRXWUhDdl9QY2kzZE1KTm1xNFU1UmV3OGdkQURiaFdkS3FOV1prSVBKRHhBOGxoRHlJTVYybUU5THd3R2UzYnRjaHNfLWVib2lsaw?oc=5",
-      "source": "ASSETPHYSICS",
-      "category": "Energy Transition",
-      "published": "2026-12-21T18:56:06+00:00",
+      "title": "JHU's sustainability report tracks progress as the university grows - Johns Hopkins University",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82aWtTQ3FPdU5vNWtXeHZQcjhVNDNXVFdvU0I0cWZENFZoM3JNU1l5dGhOa2xlNTNBc29zMk1zQmVaMmtsZFpxNFhvdHUxYzdRTWJjZEpMQ0NJUVNQdDJ3UHZPTXVyM1lXMUp3Q0kxTWN5eXJDYjBTeg?oc=5",
+      "source": "Johns Hopkins University",
+      "category": "Sustainability",
+      "published": "2026-12-17T20:35:00+00:00",
       "image": null
     },
     {
-      "title": "We are sorry, this press-release is not available in the required language! - Renewable Energy Industry",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPd2hmT0N5YlB3blBDSUptNjNsa3F4NVQ5ZzJoY09UbklIRGxTYmhtWjR0THFfT2RNMndwSlA5VU52a19UcXIwLUotNmdKa1VlMzJYNHJVM19PVmNjNzd2QzlaLURTbjZhNFlKc215SVZfbjM1eHp0a0ZCSW1hdXVUVXNsZTJybjZ5cjZITEtfUWtrdVVRa3NyRWsyYzBVRW5aR1RQY2pFUEJBcklvNXUxb3JSemM3UG9DVUQ4d3hLbVJHSXlDWkxWcDBNdndqLUdWSTZKVWlDMS0tUDVjYTg4YlNkdmhXYzU2MHBuVTRNTERKWDN5NDREVFJnNzJ4ZldVeEtYSA?oc=5",
-      "source": "Renewable Energy Industry",
-      "category": "Energy Transition",
-      "published": "2026-12-21T14:19:46+00:00",
-      "image": null
-    },
-    {
-      "title": "Panama's power grid expansion roadmap opens battery storage rift - BNamericas",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVHA2NzRHNjlOdWUzd1poSFNwSkxLNkJXRXRVV0d3RXNDRk9EX00wZ1FnWmxRTkdxQW1FaXlMeERIOXgxQ3pWbHNzLVBwNkFjQ2FweThIakRsMUsxY19BUUU5YUxUaS04RU03VGNod3hrYnJFQXdZOUNqVFVNWVVRd3JVemJxdGVsZ2FKazBsZmctOWd6Y2dGY2QwMmtuVHdCVFprQw?oc=5",
-      "source": "BNamericas",
-      "category": "Energy Transition",
-      "published": "2026-12-21T12:13:06+00:00",
+      "title": "Revised CO2 emission targets and more incentives for cleaner cars - European Parliament",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdG5uYWl0UXBHU05JTkNVSWhHemoyTko5MTY1NkZDNEQyRnJtRzQ4VTRCTHNqWU5GYkZQYjFic3Y2eDB6cDdacEIwbDFPWDRaR1pDanByUldXVzVMZk5YOXlNMjN6Si13MG9Qak5vWTRfSFV4STY5UEY4eUdoUFg4MXN2UmV1SnF6SFhpM3BZOWhoaWpHdUkyenhlNDA5a3BIVGp3Y0RJdnVPVWM0T2ttZ1N4UUNOWkx0RGFhMzU1aE5aMWQ2STlCSC1Ia0I?oc=5",
+      "source": "European Parliament",
+      "category": "Emissions Reduction",
+      "published": "2026-12-15T08:00:00+00:00",
       "image": null
     },
     {
@@ -43,27 +115,11 @@
       "image": null
     },
     {
-      "title": "4km of protection for Hamilton’s wildlife - Hamilton City Council",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbGpJekhpejlJMWZLblhfZG5kT0FwcEc5SWZCYXEtbGVMTnR4V1puYkpDUmxHTnVwbDZnMlFsZHRDSm56a1F5dVNZNzZVdjYydVV2RXFINndfbld1US1teEQ5Rm5kNzdmUHZNbUlHSG9VRmN4UGxrVUdJQk42NEl5aTFsVDJnVUdiSVlz?oc=5",
-      "source": "Hamilton City Council",
+      "title": "Hedgehog’s record-breaking travels worries conservation scientists - NewsNation",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMTdGWGFHTU9GLXBwRXdQUXBLYU9ZdFZ4aTUyWEh0Tzd6dmlOZXRHMFROcUhtMnpqWHNZbmk2dVVGVG5HY3piSzRDTmFUZ0doejRFTW5VelI5M0hKb2tPZXcyZmNJTUthQ1dIb3ktYWg3U19zMEdvOTRndGthd0NtbGdhaV9HUdIBiwFBVV95cUxOLVNkZmFEeHhpRndjdzRRUlRhcHFHOWd0TUhvNTNkTHJHVXZYVEJWN0R3X0JaX0diREdVYkJCbW9lbW9DQ2Q4RkFBdjNLbXpRQ09hc0JscFJjODI4ZGRfdmM4d24xcllhMHowSVZPTzdPbjdydGNiQ2FTbnQyQ0FSLTB4cTBsX0lTc2FJ?oc=5",
+      "source": "NewsNation",
       "category": "New Zealand",
-      "published": "2026-12-04T08:00:00+00:00",
-      "image": null
-    },
-    {
-      "title": "A hedgehog in NZ scampered a record-breaking 4km in one night ... and that’s a big worry - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORGMycmk4VmtDUWxyRHh3emFCaGdqR01tdjdLaHQzR0l4TFJqWHU0V3o3YWNKenRQcmMyUmpiMV8yRWxUczFlVnp1eDhhVEprQ2lpa1JmeDBONm5zZ244SWZ3bm5QRjdCWXRSRW1EUEROeVg2SllIUDZUY3h2RUlQeE5wYkl5VnM5c05abXRPVEN5Z3JSZkZwUVBmVVNiU0c2WGpNdFhaVlo1MDkxemdPdEZwSEFQNVdpQURBek5SWXd2QVBsSjVqeVFLbDdJaDBO?oc=5",
-      "source": "The Guardian",
-      "category": "New Zealand",
-      "published": "2026-12-03T08:00:00+00:00",
-      "image": null
-    },
-    {
-      "title": "100 years to the day: Ōtari-Wilton’s Bush celebrates centenary - Wellington City Council",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd1JxNC1BZ1VlTklveVFMNWFSSFNnOTY3MlNoRW45a2hzMXFzYmZ3RlJwZWdJTjBEUGxhLXZ5aDVmY1ZINW5PTS05Q19iMzhmOXVNck9oU0hOcnJ4WG9QWHNDZkNPOE54dEJqN0pYMXJmSEk5WW1GbWc3ZFhZTllVa0tkY09JNktHM0IzbHRFTEs4c1dPa1liM3NoaFZ4TUw4cmlUS3h6bWJJVjNzUDk0?oc=5",
-      "source": "Wellington City Council",
-      "category": "New Zealand",
-      "published": "2026-10-12T07:00:00+00:00",
+      "published": "2026-12-11T08:00:00+00:00",
       "image": null
     }
   ]
